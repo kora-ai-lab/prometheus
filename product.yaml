@@ -1,0 +1,16 @@
+nom: prometheus
+venture: kora
+archetype: outillage_fondateur
+description: "Prémisse de FHQ — système founder-HQ avant FHQ3.0"
+repo: https://github.com/kora-ai-lab/prometheus
+phase_state:
+  phase_actuelle: 1
+  palier_actuel: "1.1"
+  paliers:
+    "1.1": {nom: "Recherche utilisateur", clos: true}
+    "1.2": {nom: "Validation douleur", clos: false}
+    "1.3": {nom: "Volonté de payer", clos: false}
+  gate_criteres:
+    interviews_utilisateurs: true
+    douleur_confirmee: false
+    pret_a_payer: false
